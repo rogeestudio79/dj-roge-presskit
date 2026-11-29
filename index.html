@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DJ Rogê | Press Kit</title>
+  <meta name="description" content="DJ Rogê — groove brasileiro em frequência livre. Press kit, contato e booking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --orange: #f26522;
+      --orange-dark: #d94f14;
+      --black: #0a0a0a;
+      --gray: #1a1a1a;
+      --text: #f5f5f5;
+      --muted: #a9a9a9;
+      --max-width: 720px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--black);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ---------- Header / Hero ---------- */
+    header {
+      padding: 30px 0 10px;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .brand {
+      margin-top: 20px;
+    }
+
+    .brand h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      color: var(--text);
+    }
+
+    .tagline {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--orange);
+      margin-top: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ---------- Bio ---------- */
+    section {
+      padding: 40px 0;
+    }
+
+    section + section {
+      border-top: 1px solid #2a2a2a;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      margin-bottom: 18px;
+      color: var(--text);
+    }
+
+    .bio-cols {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .bio-cols p {
+      color: #c9c9c9;
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    .bio-cols p:last-child { margin-bottom: 0; }
+
+    .highlight {
+      color: var(--orange);
+      font-weight: 600;
+    }
+
+    /* ---------- Gallery ---------- */
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .gallery figure {
+      margin: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #111;
+      position: relative;
+      aspect-ratio: 4 / 5;
+    }
+
+    .gallery figure img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery figure:hover img {
+      transform: scale(1.05);
+    }
+
+    .gallery figure.wide {
+      grid-column: 1 / -1;
+      aspect-ratio: 16 / 9;
+    }
+
+    .gallery figure.tall {
+      aspect-ratio: 3 / 4;
+    }
+
+    @media (max-width: 480px) {
+      .brand h1 { font-size: 34px; }
+      .tagline { font-size: 15px; }
+      .gallery { grid-template-columns: 1fr; }
+      .gallery figure.wide,
+      .gallery figure.tall {
+        grid-column: auto;
+        aspect-ratio: 4 / 5;
+      }
+    }
+
+    /* ---------- Music / Links ---------- */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .link-card {
+      background: #161616;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 16px 14px;
+      text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+      text-decoration: none;
+      color: var(--text);
+      display: block;
+    }
+
+    .link-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-2px);
+    }
+
+    .link-card .icon {
+      font-size: 22px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .link-card span {
+      font-size: 14px;
+      font-weight: 600;
+      display: block;
+      word-break: break-all;
+    }
+
+    .link-card small {
+      font-size: 11px;
+      color: var(--muted);
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* ---------- Contact ---------- */
+    .contact-card {
+      background: #161616;
+      border: 1px solid #2a2a2a;
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+
+    .contact-card h3 {
+      font-size: 20px;
+      margin-bottom: 18px;
+      color: var(--text);
+      font-family: 'Playfair Display', serif;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 15px;
+      color: #d9d9d9;
+    }
+
+    .contact-item .icon {
+      color: var(--orange);
+      font-size: 18px;
+      width: 24px;
+      text-align: center;
+    }
+
+    .contact-item a {
+      color: var(--orange);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* ---------- Footer ---------- */
+    footer {
+      padding: 30px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid #2a2a2a;
+    }
+
+    footer p { margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <img src="assets/hero.jpg" alt="DJ Rogê" class="hero-image">
+
+      <div class="brand">
+        <h1>DJ ROGÊ</h1>
+        <div class="tagline">groove brasileiro em frequência livre</div>
+      </div>
+    </header>
+
+    <!-- Bio -->
+    <section>
+      <h2>Sobre</h2>
+      <div class="bio-cols">
+        <div>
+          <p>DJ Rogê é Rogerio Leite, DJ, músico e produtor audiovisual paulistano que atua desde 1999. Sua trajetória conecta pesquisa musical, criação e produção cultural, com um olhar atento às relações entre música, imagem e pista de dança.</p>
+          <p>Influenciado pela música brasileira dos anos 1970 e 1980, pelo jazz e pelo neo soul, Rogê constrói sets de house e breaks marcados pelo groove e por escolhas que aproximam diferentes épocas e linguagens. Rogê é o fundador do <span class="highlight">CLUBESONORO</span>, projeto de música eletrônica livre brasileira que busca através de novos formatos apresentar performances ao vivo explorando elementos electroacústicos como piano, baixo, violão e sintetizadores.</p>
+        </div>
+        <div>
+          <p>Com passagens por espaços de São Paulo como Club Jerome, Gaspar Bar, Caracol, Mitocondria, Bar do Netão, Barbaresco, sua atuação se estende ao <span class="highlight">Estudio79</span>, onde desenvolve trabalhos audiovisuais e assinaturas de trilhas sonoras voltadas ao cinema e documentário de cultura de música e dança.</p>
+          <p>Durante a pandemia, realizou dois minidocumentários com a colaboração de artistas da cena eletrônica brasileira, abrindo espaço para reflexões sobre cultura, sustentabilidade e bem-estar social.</p>
+          <p>Entre a pesquisa de discos, a construção de mixtapes e o encontro com o público, DJ Rogê apresenta uma seleção em constante movimento, com identidade brasileira e abertura para o inesperado.</p>
+          <p>Rogê também é co-fundador da <span class="highlight">Tamborim Records</span>, selo brasileiro de música eletrônica.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section>
+      <h2>Imagens</h2>
+      <div class="gallery">
+        <figure class="tall">
+          <img src="assets/foto1.jpg" alt="DJ Rogê - Lovehouss Radiosessions">
+        </figure>
+        <figure class="wide">
+          <img src="assets/foto4.jpg" alt="DJ Rogê - festa">
+        </figure>
+        <figure>
+          <img src="assets/foto2.jpg" alt="DJ Rogê - retrato">
+        </figure>
+        <figure class="tall">
+          <img src="assets/foto3.jpg" alt="DJ Rogê - vinil">
+        </figure>
+        <figure>
+          <img src="assets/foto5.jpg" alt="DJ Rogê - nova foto">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Music / Links -->
+    <section>
+      <h2>Onde ouvir</h2>
+      <div class="links-grid">
+        <a href="https://instagram.com/dj.roge" target="_blank" class="link-card">
+          <span class="icon">📷</span>
+          <span>Instagram</span>
+          <small>@dj.roge</small>
+        </a>
+        <a href="https://mixcloud.com/dj-roge" target="_blank" class="link-card">
+          <span class="icon">☁️</span>
+          <span>Mixcloud</span>
+          <small>mixcloud.com/dj-roge</small>
+        </a>
+        <a href="https://soundcloud.com/dj-roge" target="_blank" class="link-card">
+          <span class="icon">☁️</span>
+          <span>SoundCloud</span>
+          <small>soundcloud.com/dj-roge</small>
+        </a>
+        <a href="https://open.spotify.com/artist/DJ%20ROGÊ" target="_blank" class="link-card">
+          <span class="icon">🟢</span>
+          <span>Spotify</span>
+          <small>DJ ROGÊ</small>
+        </a>
+        <a href="https://youtu.be/MHQlcuedaC4" target="_blank" class="link-card">
+          <span class="icon">▶️</span>
+          <span>YouTube</span>
+          <small>youtu.be/MHQlcuedaC4</small>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+      <div class="contact-card">
+        <h3>Contato / Booking</h3>
+        <div class="contact-item">
+          <span class="icon">📷</span>
+          <div>
+            <div>Instagram</div>
+            <a href="https://instagram.com/dj.roge" target="_blank">@dj.roge</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📱</span>
+          <div>
+            <div>WhatsApp</div>
+            <a href="https://wa.me/5511980555799" target="_blank">+55 11 98055-5799</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>DJ Rogê — groove brasileiro em frequência livre</p>
+      <p>&copy; 2026 DJ Rogê. Todos os direitos reservados.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
